@@ -1,6 +1,6 @@
 interface:
   display_name: "/xxd-panel-094"
-  short_description: "古典双色书：把照片画成细墨线加一种专色、大片纸白的旧书插图"
+  short_description: "花角细线框·双色套印·旧书卷首画：把照片画成细墨线加一种专色、大片纸白的旧书插图"
   default_prompt: "Use $xxd-panel-094 to turn my photo into Classic Two-Color Book artwork."
 
 policy:

@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 094｜Classic Two-Color Book: redraws the subject, pose and story of a photo as an early twentieth-century book plate in pen and ink with one spot colour — fine restrained ink lines, a few solid blacks and light hatching, a single colour taken from the photo and used only on a few key areas, the subject small and isolated in very large negative space on warm old paper or ivory, an optional thin hand-drawn decorative border or corner ornaments, faint paper fibre and slight misregistration, and a few words in a thin classical book typeface placed like a running head, margin note or epigraph. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-094 or asks for vintage book illustration, pen-and-ink with spot colour, or two-colour print illustration from a photo.",
-  "short_description": "古典双色书：把照片画成细墨线加一种专色、大片纸白的旧书插图",
+  "short_description": "花角细线框·双色套印·旧书卷首画：把照片画成细墨线加一种专色、大片纸白的旧书插图",
   "zh-CN": {
-    "name": "古典双色书",
+    "name": "花角细线框·双色套印·旧书卷首画",
+    "old_name": "古典双色书",
+    "open": "漆黑的荒原和浓绿的河水，到了画里大多退成白纸。细黑线、排线和局部实黑撑起形，再借原图主色点几笔。",
+    "points": [
+      {
+        "title": "部分退绿显出街巷",
+        "text": "银杏叶那张，叶脉间的叶片里画着细小楼房。部分区块退成白底黑线，原本埋在绿底里的街巷跳了出来。扇形边缘和放射叶脉照旧，依然认得出那片叶。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "促销单成了孤岛航图",
+        "text": "橘红飞机那张，原图是酒吧生蚝单，成品却把紫线画成黑墨孤岛。四周添了海浪、远岛和虚线航道。叫卖的粗字换成边角短句，看画的人会顺着虚线跟飞机绕岛走。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "黑白画面只配一色，怎么不单调？写上「双色套印」就行，一版印黑墨，一版印纯色。墨线和实黑定明暗。纯色点在河流、麦穗和角花上，画面就有了层次。",
+    "trick_prompt": "暖白旧纸底钢笔线描，细黑墨线配局部实黑与排线；双色套印，提纯一色点缀焦点，大片留白，加角花细框与旧铅字短句。",
+    "when": "照片里有一处亮眼主色的时候用：一条绿河、两株麦穗，或者一片大叶子。",
     "tagline": "把照片画成一页细墨线、一种专色和大片留白的旧书插图。",
     "look": "主体用纤细克制的墨线重画，只在少数地方压一点实黑、加几道排线，复杂背景几乎全部去掉。颜色只有黑墨加一种专色，专色从照片里最有代表性的颜色提纯而来，只落在衣服、一扇窗、一朵花或光线这类关键处。主体往往被缩小、偏到一边，四周是大片旧纸色或象牙白，可加一圈略带手工误差的细边框或角花，带轻微纸纤维和套印偏差。文字很少，用纤细的古典铅字体，像页眉、边注或扉页题记一样印在书页里。",
     "traits": ["纤细墨线", "局部实黑", "单一专色", "极大负空间", "手绘装饰边框", "旧式书页排版"],
