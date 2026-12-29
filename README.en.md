@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 094｜Classic Two-Color Book
+# XXD Panel 094｜Floral-Corner Frame · Two-Colour Overprint · Frontispiece
 
 **Turns a photo into an old book plate of fine ink lines, one spot colour and wide open paper.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Pitch-black moorland and deep-green rivers mostly give way to bare paper here. Fine black lines, hatching, and patches of solid black hold the shapes together, with a few touches borrowed from the photo's main colour.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Where the green recedes, streets appear"><br><strong>Where the green recedes, streets appear</strong><br>In the ginkgo leaf one, tiny buildings sit inside the leaf between the veins. Some sections revert to black lines on white paper, letting the streets and lanes buried in the green stand out. The fan-shaped edge and radiating veins stay as they were, so you can still recognise the leaf.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="From promo flyer to island chart"><br><strong>From promo flyer to island chart</strong><br>In the orange-red plane one, the source is an oyster flyer from a bar, yet the finished piece turns the purple lines into a lone island in black ink. Around it sit sea waves, a distant island, and a dashed flight path. The bold promo lettering gives way to short phrases tucked in the corners, so your eye follows the dashed route around the island with the planes.</td>
+  </tr>
+</table>
+
+**Steal this trick:** How do you stop black-and-white art with a single colour from feeling flat? Ask for “two-colour overprint”: one plate prints black ink and the other prints a single pure colour. Ink lines and solid black set the light and shade, while touches of that colour on rivers, ears of wheat, and corner ornaments add depth.
+
+Copy this line:
+
+> Pen-and-ink line drawing on warm aged white paper, fine black ink lines with patches of solid black and hatching; two-colour overprint, one pure spot colour accenting the focal point, generous negative space, a fine border with corner ornaments, and a short phrase in old lead type.
+
+**When to use it:** Use this when a photo has one standout colour: a green river, two stalks of wheat, or a single big leaf.
+
+**Formerly:** Classic Two-Color Book<br>**Keywords:** Fine ink lines · Spot solid black · One spot colour · Extreme negative space · Hand-drawn border · Old book layout
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 094 prompt.
 
-- **What it looks like:** The subject is redrawn in fine, restrained ink lines, with solid black and a little hatching in only a few places, and most of the busy background simply disappears. The colour is black ink plus one spot colour, distilled from the most telling colour in the photo and placed only on key spots such as a coat, a window, a flower or a patch of light. The subject is often small and off to one side within large fields of old-paper or ivory tone, sometimes inside a thin, slightly hand-wobbled border or corner ornaments, with faint paper fibre and misregistration. Text is sparse, set in a thin classical book face like a running head, margin note or frontispiece epigraph.
-- **Keywords:** Fine ink lines · Spot solid black · One spot colour · Extreme negative space · Hand-drawn border · Old book layout
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

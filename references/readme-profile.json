@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 094｜Classic Two-Color Book: redraws the subject, pose and story of a photo as an early twentieth-century book plate in pen and ink with one spot colour — fine restrained ink lines, a few solid blacks and light hatching, a single colour taken from the photo and used only on a few key areas, the subject small and isolated in very large negative space on warm old paper or ivory, an optional thin hand-drawn decorative border or corner ornaments, faint paper fibre and slight misregistration, and a few words in a thin classical book typeface placed like a running head, margin note or epigraph. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-094 or asks for vintage book illustration, pen-and-ink with spot colour, or two-colour print illustration from a photo.",
+  "skill_description": "XXD Panel 094｜Floral-Corner Frame · Two-Colour Overprint · Frontispiece: redraws the subject, pose and story of a photo as an early twentieth-century book plate in pen and ink with one spot colour — fine restrained ink lines, a few solid blacks and light hatching, a single colour taken from the photo and used only on a few key areas, the subject small and isolated in very large negative space on warm old paper or ivory, an optional thin hand-drawn decorative border or corner ornaments, faint paper fibre and slight misregistration, and a few words in a thin classical book typeface placed like a running head, margin note or epigraph. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-094 or asks for vintage book illustration, pen-and-ink with spot colour, or two-colour print illustration from a photo. Formerly Classic Two-Color Book.",
   "short_description": "花角细线框·双色套印·旧书卷首画：把照片画成细墨线加一种专色、大片纸白的旧书插图",
   "zh-CN": {
     "name": "花角细线框·双色套印·旧书卷首画",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Classic Two-Color Book",
+    "name": "Floral-Corner Frame · Two-Colour Overprint · Frontispiece",
+    "old_name": "Classic Two-Color Book",
+    "open": "Pitch-black moorland and deep-green rivers mostly give way to bare paper here. Fine black lines, hatching, and patches of solid black hold the shapes together, with a few touches borrowed from the photo's main colour.",
+    "points": [
+      {
+        "title": "Where the green recedes, streets appear",
+        "text": "In the ginkgo leaf one, tiny buildings sit inside the leaf between the veins. Some sections revert to black lines on white paper, letting the streets and lanes buried in the green stand out. The fan-shaped edge and radiating veins stay as they were, so you can still recognise the leaf.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "From promo flyer to island chart",
+        "text": "In the orange-red plane one, the source is an oyster flyer from a bar, yet the finished piece turns the purple lines into a lone island in black ink. Around it sit sea waves, a distant island, and a dashed flight path. The bold promo lettering gives way to short phrases tucked in the corners, so your eye follows the dashed route around the island with the planes.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "How do you stop black-and-white art with a single colour from feeling flat? Ask for “two-colour overprint”: one plate prints black ink and the other prints a single pure colour. Ink lines and solid black set the light and shade, while touches of that colour on rivers, ears of wheat, and corner ornaments add depth.",
+    "trick_prompt": "Pen-and-ink line drawing on warm aged white paper, fine black ink lines with patches of solid black and hatching; two-colour overprint, one pure spot colour accenting the focal point, generous negative space, a fine border with corner ornaments, and a short phrase in old lead type.",
+    "when": "Use this when a photo has one standout colour: a green river, two stalks of wheat, or a single big leaf.",
     "tagline": "Turns a photo into an old book plate of fine ink lines, one spot colour and wide open paper.",
     "look": "The subject is redrawn in fine, restrained ink lines, with solid black and a little hatching in only a few places, and most of the busy background simply disappears. The colour is black ink plus one spot colour, distilled from the most telling colour in the photo and placed only on key spots such as a coat, a window, a flower or a patch of light. The subject is often small and off to one side within large fields of old-paper or ivory tone, sometimes inside a thin, slightly hand-wobbled border or corner ornaments, with faint paper fibre and misregistration. Text is sparse, set in a thin classical book face like a running head, margin note or frontispiece epigraph.",
     "traits": ["Fine ink lines", "Spot solid black", "One spot colour", "Extreme negative space", "Hand-drawn border", "Old book layout"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "古典二色刷りの本",
-    "tagline": "写真を、細い墨線と一色の特色、広い余白でできた古い本の挿絵にします。",
+    "name": "隅飾りの細枠・2色の重ね刷り・古書の口絵",
+    "old_name": "古典二色刷りの本",
+    "open": "真っ黒な荒野も濃い緑の川も、絵にするとほとんどが白い紙のまま残ります。細い墨線とハッチング、部分的な黒ベタで形をつくり、元画像の主色を少しだけ差しています。",
+    "points": [
+      {
+        "title": "緑を抜いて浮かぶ街並み",
+        "text": "イチョウの葉を描いた1枚です。葉脈のあいだに小さな建物が描かれています。一部の区画を白地に墨線だけにしたことで、緑に埋もれていた路地がくっきり浮かび上がります。扇形の縁と放射状の葉脈はそのままなので、ちゃんとイチョウの葉だとわかります。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "宣伝チラシが孤島の航路図に",
+        "text": "朱赤の飛行機の1枚です。元はバーの生ガキの宣伝チラシですが、仕上がりでは紫の線が墨線の孤島に変わっています。まわりには波や遠くの島、点線の航路が描き足されました。派手な太字の宣伝文句を隅の短い言葉に替えたので、見る人は点線をたどり、飛行機と一緒に島をぐるっと巡ります。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "モノクロの絵に1色だけ足して単調にしないコツは、プロンプトに「2色の重ね刷り」と入れることです。1版目は黒インク、もう1版は濁りのない1色で刷るイメージです。明暗は墨線と黒ベタで決めます。その1色を川や麦の穂、隅飾りだけに差すと、画面に奥行きが生まれます。",
+    "trick_prompt": "ほんのり暖かい古紙色の背景にペン線画、細い墨線に部分的な黒ベタとハッチングを合わせる。2色の重ね刷り、濁りのない1色を焦点だけに差す。大きな余白を残し、隅飾り付きの細い枠と古い活字風の短い言葉を添える。",
+    "when": "写真の中に目を引く主色が1か所あるときに合います。1本の緑の川、2本の麦の穂、あるいは大きな葉が1枚写っている写真などです。",
+    "tagline": "写真を、細い墨線と1色の特色、大きな余白が映える古書の口絵に仕立てます。",
     "look": "主役は細く控えめな墨線で描き直し、ベタの黒と少しのハッチングはごく一部だけ。込み入った背景はほとんど消えます。色は黒インクと特色一色だけで、特色は写真でいちばん象徴的な色を澄ませたもの。服、窓、一輪の花、光など要所にだけ置かれます。主役は小さく片側に寄せられることが多く、周りは古紙色やアイボリーの広い余白。手仕事の揺れがある細い飾り枠や角飾りを添えることもあり、紙の繊維や版ずれがかすかに残ります。文字は少なく、細い古典的な活字体で柱、傍注、扉の題辞のように本のページに刷られています。",
-    "traits": ["細い墨線", "部分的なベタ黒", "特色一色", "大きな余白", "手描きの飾り枠", "古い本の組版"],
+    "traits": ["細い墨線", "部分的な黒ベタ", "1色の特色", "たっぷりした余白", "手描きの装飾枠", "古書風のページレイアウト"],
     "good": [
       "静かな主役がひとつある写真：窓辺の人、一羽の鳥、一本の木、小さな家",
       "気分や物語のある瞬間：凧を揚げる子ども、傘をさして歩く人、窓の外を見る猫",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "고전 2색 책",
-    "tagline": "사진을 가는 먹선과 별색 하나, 넓은 여백으로 된 옛 책 삽화로 바꿉니다.",
+    "name": "꽃무늬 테두리 · 2색 오버프린트 · 옛 책 권두화",
+    "old_name": "고전 2색 책",
+    "open": "칠흑 같은 황야와 짙은 초록 강물도 그림에서는 대부분 흰 종이로 비워 둬요. 가는 먹선과 해칭, 부분적인 검정 면으로 형태를 세우고 원본의 주색을 몇 군데만 살짝 얹어요.",
+    "points": [
+      {
+        "title": "초록을 덜어 드러난 골목",
+        "text": "은행잎 그림은 잎맥 사이사이에 자잘한 건물들이 그려져 있어요. 몇몇 구역의 초록만 빼고 흰 바탕에 검은 선으로 남기니, 초록에 묻혀 있던 골목길이 또렷하게 튀어나와요. 부채꼴 가장자리와 방사형으로 뻗은 잎맥은 그대로라, 여전히 그 은행잎이라는 게 한눈에 들어와요.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "할인 전단이 외딴섬 항로도로",
+        "text": "다홍빛 비행기 그림은 원본이 바의 굴 할인 전단인데, 완성본에서는 보라색 선이 검은 먹선으로 그린 외딴섬의 등고선이 됐어요. 주변에는 파도와 먼 섬, 점선 항로도 덧붙였어요. 큼직하게 외치던 굵은 글자는 모서리의 짧은 문구로 바뀌어, 보는 사람 시선이 점선을 따라 비행기와 함께 섬 둘레를 돌게 돼요.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "흑백 화면에 색 하나만 더해도 단조롭지 않게 할 수 있어요. '2색 오버프린트'라고 적으면 돼요. 한 판엔 검은 잉크를, 다른 한 판엔 단색 잉크를 찍는 거예요. 먹선과 검정 면으로 명암을 잡고, 그 한 가지 색을 강물과 밀 이삭, 모서리 장식에 더하면 화면에 층이 생겨요.",
+    "trick_prompt": "따뜻한 미색의 오래된 종이 배경 펜 선화, 가는 검은 잉크선과 부분 검정 면, 해칭; 2색 오버프린트, 정제한 한 가지 색으로 초점에 부분 포인트 채색, 넓은 여백, 모서리 꽃장식이 있는 가는 테두리와 옛 활자 느낌의 짧은 문구",
+    "when": "사진에 도드라지는 주색이 한 군데 있을 때 쓰기 좋아요. 초록 강물 한 줄기, 밀 이삭 두 줄기, 아니면 커다란 잎사귀 하나가요.",
+    "tagline": "사진을 가는 먹선과 한 가지 별색, 넓은 여백을 살린 옛 책 삽화로 그려요.",
     "look": "주인공은 가늘고 절제된 먹선으로 다시 그리고, 먹 채움과 약간의 해칭은 몇 군데에만 씁니다. 복잡한 배경은 거의 사라집니다. 색은 검은 잉크와 별색 하나뿐이며, 별색은 사진에서 가장 상징적인 색을 맑게 다듬어 옷, 창문, 꽃 한 송이, 빛 같은 핵심 부분에만 놓습니다. 주인공은 작게 한쪽으로 비켜 앉는 경우가 많고, 주위는 옛 종이색이나 아이보리의 넓은 여백입니다. 손맛이 남은 가는 장식 테두리나 모서리 장식을 더하기도 하며, 종이 섬유와 인쇄 어긋남이 옅게 남습니다. 글자는 적고, 가는 고전 활자체로 머리말, 방주, 속표지 제사처럼 책장에 인쇄된 듯 놓입니다.",
-    "traits": ["가는 먹선", "부분 먹 채움", "단일 별색", "극단적 여백", "손그림 장식 테두리", "옛 책 조판"],
+    "traits": ["가는 먹선", "부분적인 검정 면", "한 가지 별색", "넓은 네거티브 스페이스", "손으로 그린 장식 테두리", "옛 책의 페이지 구성"],
     "good": [
       "조용한 주인공 하나가 있는 사진: 창가의 사람, 새 한 마리, 나무 한 그루, 작은 집",
       "감정이나 이야기가 담긴 순간: 연 날리는 아이, 우산 쓰고 걷는 사람, 창밖을 보는 고양이",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "كتاب كلاسيكي بلونين",
-    "tagline": "يحوّل الصورة إلى لوحة من كتاب قديم بخطوط حبر رفيعة ولون خاص واحد وورق واسع الفراغ.",
+    "name": "إطار بزوايا مزهرة · طباعة متراكبة بلونين · صفحة استهلالية قديمة",
+    "old_name": "كتاب كلاسيكي بلونين",
+    "open": "تتراجع في الرسمة مساحة البرية السوداء الداكنة ومياه النهر الخضراء، ليحلّ محلّهما في معظم المساحة بياض الورق. تبني الخطوط السوداء الدقيقة والتهشير ومساحات السواد المحدودة الأشكال، ثم تضيف إليها بضع لمسات من اللون الرئيسي في الصورة الأصلية.",
+    "points": [
+      {
+        "title": "تراجع الأخضر يُظهر الأزقة",
+        "text": "في رسمة ورقة الجنكو، تظهر مبانٍ صغيرة داخل مساحة الورقة بين العروق. تتخلى بعض الأقسام عن اللون الأخضر لتتحول إلى خطوط سوداء على خلفية بيضاء، فتبرز للعين الأزقة التي كانت مدفونة في الأخضر. أما الحافة ذات الشكل المروحي والعروق الشعاعية فتبقى على حالها، لذا يظل التعرّف على تلك الورقة سهلاً.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "منشور العروض يصير خريطة طيران لجزيرة",
+        "text": "في رسمة الطائرات البرتقالية المحمرة، كان الأصل منشوراً ترويجياً للمحار في حانة، لكن العمل النهائي حوّل الخطوط البنفسجية إلى جزيرة معزولة مرسومة بالحبر الأسود. أضيفت حولها أمواج وجزيرة بعيدة ومسار طيران متقطع. وحلّت عبارات قصيرة في الزوايا محل الكلمات المكتوبة بخط عريض ذات النبرة الدعائية، فيتتبع الناظر إلى الرسمة الخط المتقطع مع الطائرتين حول الجزيرة.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "كيف تتجنب الرتابة في رسمة بالأبيض والأسود مع لون واحد؟ يكفي أن تكتب «طباعة متراكبة بلونين» في الموجّه: لوح يطبع الحبر الأسود، وآخر يطبع لوناً نقياً واحداً. تتولى خطوط الحبر ومساحات السواد تحديد الضوء والظل، وتوضع لمسات اللون النقي على النهر وسنابل القمح وزخارف الزوايا فيكتسب المشهد عمقاً.",
+    "trick_prompt": "رسم بقلم الحبر على خلفية ورق قديم أبيض دافئ، خطوط حبر سوداء دقيقة مع مساحات سوداء محدودة وتهشير؛ طباعة متراكبة بلونين، لون واحد صافٍ لإضافة لمسات إلى بؤرة التركيز، مساحة فارغة واسعة، مع إطار دقيق بزوايا مزخرفة وعبارات قصيرة بحروف رصاص قديمة.",
+    "when": "تناسب هذه الطريقة الصور التي يبرز فيها لون رئيسي لافت: نهر أخضر، أو سنبلتا قمح، أو ورقة شجر كبيرة.",
+    "tagline": "تحوّل الصورة إلى لوحة من كتاب قديم، بخطوط حبر دقيقة ولون طباعة خاص واحد ومساحة واسعة من بياض الورق.",
     "look": "يُعاد رسم العنصر بخطوط حبر رفيعة متحفظة، مع أسود مصمت وقليل من التظليل في مواضع معدودة فقط، وتختفي الخلفية المزدحمة تقريباً. الألوان حبر أسود ولون خاص واحد، يُستخلص من أكثر ألوان الصورة دلالة ويوضع فقط على مواضع أساسية مثل معطف أو نافذة أو زهرة أو بقعة ضوء. كثيراً ما يكون العنصر صغيراً ومنزاحاً إلى جانب وسط مساحات واسعة بلون الورق القديم أو العاجي، وقد يحيط به إطار رفيع أو زخارف زوايا فيها ارتجاف اليد، مع ألياف ورق خفيفة وانزياح طباعي. النص قليل، بحرف طباعي كلاسيكي رفيع، كترويسة صفحة أو حاشية أو إهداء في صفحة العنوان.",
-    "traits": ["خطوط حبر رفيعة", "أسود مصمت موضعي", "لون خاص واحد", "فراغ سلبي واسع", "إطار زخرفي يدوي", "تنضيد كتب قديمة"],
+    "traits": ["خطوط حبر دقيقة", "مساحات سوداء محدودة", "لون طباعة خاص واحد", "مساحة سلبية شاسعة", "إطار مزخرف مرسوم باليد", "تنسيق صفحة من كتاب قديم"],
     "good": [
       "صور فيها عنصر واحد هادئ: شخص عند نافذة، طائر، شجرة، بيت صغير",
       "لحظات فيها مزاج أو حكاية: طفل يطيّر طائرة ورقية، شخص يمشي تحت مظلة، قطة تنظر إلى الخارج",
